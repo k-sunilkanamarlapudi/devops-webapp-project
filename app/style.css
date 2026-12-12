@@ -1,0 +1,43 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.container {
+    max-width: 700px;
+    margin: 80px auto;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+.status {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 40px;
+    color: #64748b;
+}
+
