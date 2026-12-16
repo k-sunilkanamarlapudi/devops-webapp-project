@@ -76,20 +76,6 @@ The application is accessible through the EC2 public IPv4 address over HTTP.
 
 [View Source Code](https://github.com/k-sunilkanamarlapudi/devops-webapp-project)
 
-## Screenshots
-
-### Jenkins Pipeline
-![Jenkins Pipeline](screenshots/jenkins-pipeline.png)
-
-### Kubernetes Deployment
-![Kubernetes Deployment](screenshots/kubernetes-deployment.png)
-
-### Docker Hub Repository
-![Docker Hub Repository](screenshots/dockerhub-repository.png)
-
-### Deployed Web Application
-![Deployed Web Application](screenshots/deployed-webapp.png)
-
 ## Key Learnings
 
 - Building automated CI/CD pipelines using Jenkins.
